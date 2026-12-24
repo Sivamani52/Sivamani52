@@ -1,194 +1,230 @@
-<!-- Header Banner -->
-<div align="center">
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=blur&height=210&color=0:0d1117,50:0f172a,100:172554&section=header&text=Sivamani%20Nadavala&fontSize=44&fontColor=e6edf3&fontAlignY=42&desc=Full%20Stack%20Developer%20%20%7C%20%20CSE%20(AI%20%26%20ML)%20%20%7C%20%20Class%20of%202027&descSize=16&descAlignY=64&animation=fadeIn"
-    alt="Sivamani Nadavala — Full Stack Developer"
-  />
-</div>
+\<!-- ================================================= -->
 
-<!-- Typing Role Animation -->
-<div align="center">
-  <a href="https://github.com/Sivamani52">
-    <img
-      src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=2800&pause=1100&color=38BDF8&center=true&vCenter=true&width=560&height=42&lines=Full+Stack+Developer;React.js+Developer;Backend+Developer;Problem+Solver;Java+DSA+Enthusiast"
-      alt="Full Stack Developer | React.js Developer | Backend Developer | Problem Solver | Java DSA Enthusiast"
-    />
-  </a>
-</div>
+\<!--                 HERO SECTION                      -->
 
-<br />
+\<!-- ================================================= -->
 
-<!-- Minimal Social Links (replace YOUR_LEETCODE_USERNAME with your LeetCode handle) -->
-<div align="center">
-  <a href="https://www.linkedin.com/in/sivamani-nadavala-817057327/" target="_blank">
-    <img
-      src="https://custom-icon-badges.demolab.com/badge/LinkedIn-161b22?style=for-the-badge&logo=linkedin-white&logoColor=38bdf8"
-      alt="LinkedIn"
-    />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://github.com/Sivamani52" target="_blank">
-    <img
-      src="https://img.shields.io/badge/GitHub-161b22?style=for-the-badge&logo=github&logoColor=e6edf3"
-      alt="GitHub"
-    />
-  </a>
-  &nbsp;&nbsp;
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/" target="_blank">
-    <img
-      src="https://img.shields.io/badge/LeetCode-161b22?style=for-the-badge&logo=leetcode&logoColor=FFA116"
-      alt="LeetCode"
-    />
-  </a>
-</div>
+\<div align="center">
 
-<br />
+# 👋 Hi, I'm Sivamani Nadavala
+
+### B.Tech CSE (AI & ML) Student | Full Stack Developer
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=650&lines=Full+Stack+Developer;React.js+%7C+Node.js+%7C+Express.js;Java+DSA+Enthusiast;Building+Real-World+Applications;Always+Learning+%26+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=3000\&pause=1000\&color=36BCF7\&center=true\&vCenter=true\&width=650\&lines=Full+Stack+Developer;React.js+%7C+Node.js+%7C+Express.js;Java+DSA+Enthusiast;Building+Real-World+Applications;Always+Learning+%26+Building)" alt="Typing SVG" />
+
+\<p>
+&#x20; \<img src="[https://komarev.com/ghpvc/?username=Sivamani52&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge](https://komarev.com/ghpvc/?username=Sivamani52\&label=PROFILE+VIEWS\&color=0e75b6\&style=for-the-badge)" alt="Profile Views"/>
+\</p>
+
+\<p>
+&#x20; \<a href="[https://github.com/Sivamani52](https://github.com/Sivamani52)">
+&#x20;   \<img src="[https://img.shields.io/github/followers/Sivamani52?label=Followers&style=for-the-badge&color=blue](https://img.shields.io/github/followers/Sivamani52?label=Followers\&style=for-the-badge\&color=blue)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Sivamani52?tab=repositories](https://github.com/Sivamani52?tab=repositories)">
+&#x20;   \<img src="[https://img.shields.io/badge/Public%20Repositories-Explore-black?style=for-the-badge&logo=github](https://img.shields.io/badge/Public%20Repositories-Explore-black?style=for-the-badge\&logo=github)" />
+&#x20; \</a>
+\</p>
+
+📍 Tirupati, Andhra Pradesh, India
+
+\</div>
 
 ---
 
-## About
+## 👨‍💻 About Me
 
-I am **Sivamani Nadavala**, a Computer Science and Engineering undergraduate specializing in **Artificial Intelligence & Machine Learning** at **Sri Venkateswara College of Engineering, Tirupati** (Class of 2027).
+I'm a B.Tech Computer Science student specializing in Artificial Intelligence and Machine Learning, passionate about building full-stack web applications.
 
-I focus on building clean, responsive web applications from database schema to user interface, while sharpening my algorithmic thinking and problem-solving discipline through consistent **Java DSA** practice.
-
-<br />
-
-| | |
-| :--- | :--- |
-| **Role** | Full Stack Developer &nbsp;·&nbsp; CSE (AI & ML) Student |
-| **Institution** | Sri Venkateswara College of Engineering, Tirupati |
-| **Graduation** | 2027 |
-| **Core Stack** | Java &nbsp;·&nbsp; JavaScript &nbsp;·&nbsp; React.js &nbsp;·&nbsp; Node.js &nbsp;·&nbsp; Express.js |
-| **Databases** | MySQL &nbsp;·&nbsp; MongoDB |
-| **Focus** | End-to-End Web Development &nbsp;·&nbsp; Backend APIs &nbsp;·&nbsp; Data Structures & Algorithms |
-
-<br />
+- 💻 Interested in Full Stack Development and Software Engineering.
+- 🚀 Currently working on **AgriRent**, an agricultural equipment rental platform.
+- 🌱 Building applications using React.js, Node.js, Express.js and MySQL.
+- 🧠 Practising Data Structures and Algorithms using Java.
+- 🎯 Seeking full-time opportunities as a Software Engineer or Full Stack Developer in 2027.
+- 🤝 Interested in collaborating on real-world projects and open-source contributions.
 
 ---
 
-## Tech Stack
+## 🛠️ Tech Stack & Tools
 
-<div align="center">
+### Programming Languages
 
-| Layer | Technologies |
-| :--- | :--- |
-| **Languages & Runtime** | <img src="https://skillicons.dev/icons?i=java,js,nodejs&theme=dark" height="38" alt="Java, JavaScript, Node.js" /><br />`Java` &nbsp; `JavaScript` &nbsp; `Node.js` |
-| **Frontend & Backend** | <img src="https://skillicons.dev/icons?i=react,express&theme=dark" height="38" alt="React.js, Express.js" /><br />`React.js` &nbsp; `Express.js` |
-| **Databases** | <img src="https://skillicons.dev/icons?i=mysql,mongodb&theme=dark" height="38" alt="MySQL, MongoDB" /><br />`MySQL` &nbsp; `MongoDB` |
-| **Developer Tools** | <img src="https://skillicons.dev/icons?i=git,github,postman,vscode&theme=dark" height="38" alt="Git, GitHub, Postman, VS Code" /><br />`Git` &nbsp; `GitHub` &nbsp; `Postman` &nbsp; `VS Code` |
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=java,js,sql](https://skillicons.dev/icons?i=java,js,sql)" />
+\</p>
 
-</div>
+### Frontend Development
 
-<br />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=react,vite,tailwind,html,css](https://skillicons.dev/icons?i=react,vite,tailwind,html,css)" />
+\</p>
 
----
+### Backend Development
 
-## Featured Projects
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express](https://skillicons.dev/icons?i=nodejs,express)" />
+\</p>
 
-<!-- Replace the placeholders below with your actual repositories, short descriptions, and live links (remove the Live link if not deployed). -->
+### Databases
 
-| Project | Overview | Stack | Links |
-| :--- | :--- | :--- | :--- |
-| **[Project Name 01]** | *One-line description of what you built and the problem it solves.* | `[Tech Stack]` | [Repository ↗](https://github.com/Sivamani52/YOUR_PROJECT_1_REPO) · [Live ↗](https://YOUR_PROJECT_1_LIVE_URL) |
-| **[Project Name 02]** | *One-line description of what you built and the problem it solves.* | `[Tech Stack]` | [Repository ↗](https://github.com/Sivamani52/YOUR_PROJECT_2_REPO) · [Live ↗](https://YOUR_PROJECT_2_LIVE_URL) |
-| **[Project Name 03]** | *One-line description of what you built and the problem it solves.* | `[Tech Stack]` | [Repository ↗](https://github.com/Sivamani52/YOUR_PROJECT_3_REPO) |
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,mongodb](https://skillicons.dev/icons?i=mysql,mongodb)" />
+\</p>
 
-<p align="right">
-  <a href="https://github.com/Sivamani52?tab=repositories"><sub>Explore all repositories ↗</sub></a>
-</p>
+### Tools & Platforms
 
-<br />
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,postman,vscode,cloudinary](https://skillicons.dev/icons?i=git,github,postman,vscode,cloudinary)" />
+\</p>
 
----
-
-## GitHub Analytics
-
-<div align="center">
-  <img
-    height="168"
-    src="https://github-stats-extended.vercel.app/api?username=Sivamani52&show_icons=true&hide_border=false&bg_color=0d1117&border_color=21262d&title_color=38bdf8&icon_color=818cf8&text_color=c9d1d9&ring_color=38bdf8&border_radius=8"
-    alt="Sivamani52 GitHub Statistics"
-  />
-  &nbsp;
-  <img
-    height="168"
-    src="https://github-stats-extended.vercel.app/api/top-langs?username=Sivamani52&layout=compact&hide_border=false&bg_color=0d1117&border_color=21262d&title_color=38bdf8&text_color=c9d1d9&border_radius=8"
-    alt="Sivamani52 Most Used Languages"
-  />
-</div>
-
-<br />
-
-<div align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=Sivamani52&hide_border=false&background=0d1117&border=21262d&stroke=21262d&ring=38bdf8&fire=38bdf8&currStreakNum=e6edf3&sideNums=e6edf3&currStreakLabel=38bdf8&sideLabels=8b949e&dates=8b949e&border_radius=8"
-    alt="Sivamani52 GitHub Streak Statistics"
-  />
-</div>
-
-<br />
+**Other Technologies:** REST APIs, JWT Authentication, Brevo.
 
 ---
 
-## Coding Activity & Metrics
+## 🚀 Featured Projects
 
-<div align="center">
-  <img
-    width="100%"
-    src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Sivamani52&theme=github_dark"
-    alt="Sivamani52 Profile Summary"
-  />
-</div>
+### 1. 🌾 AgriRent – Agricultural Equipment Rental Platform
 
-<br />
+A web-based platform that connects farmers with agricultural equipment owners, allowing farmers to discover and rent equipment.
 
-<div align="center">
-  <img
-    width="100%"
-    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=Sivamani52&bg_color=0d1117&color=8b949e&line=38bdf8&point=e6edf3&area=true&area_color=1e3a5f&title_color=38bdf8&border_color=21262d&hide_border=false&radius=8&custom_title=Contribution%20Activity"
-    alt="Sivamani52 Contribution Activity Graph"
-  />
-</div>
+**Key Features:**
 
-<br />
+- Role-based authentication and authorization.
+- Equipment listing and management.
+- Area Admin equipment verification.
+- Farmer equipment booking.
+- 20% advance payment workflow.
+- Image and video uploads.
+
+**Tech Stack:** React.js, Node.js, Express.js, MySQL, JWT, Cloudinary, Brevo.
+
+**GitHub:** Repository coming soon.
 
 ---
 
-## LeetCode
+### 2. 🏢 Staffora – Employee Management SaaS
 
-<!-- Replace YOUR_LEETCODE_USERNAME in both the anchor href and image src below. -->
+A full-stack employee management application designed to simplify HR operations and employee administration.
 
-<div align="center">
-  <a href="https://leetcode.com/u/YOUR_LEETCODE_USERNAME/" target="_blank">
-    <img
-      src="https://leetcard.jacoblin.cool/YOUR_LEETCODE_USERNAME?theme=dark&font=JetBrains+Mono&ext=heatmap&border=0&radius=8"
-      alt="LeetCode Stats"
-    />
-  </a>
-</div>
+**Key Features:**
 
-<br />
+- Role-based access control.
+- Employee management.
+- Attendance management.
+- Leave management.
+- HR and Admin dashboards.
+
+**Tech Stack:** React.js, Node.js, Express.js, MySQL, JWT.
+
+🔗 [GitHub Repository](https://github.com/Sivamani52/staffora-employee-management-saas)
 
 ---
 
-<div align="center">
-  <br />
-  <p>
-    <sub><em>&ldquo;Simplicity is prerequisite for reliability.&rdquo;</em> &nbsp;&mdash;&nbsp; Edsger W. Dijkstra</sub>
-  </p>
-  <p>
-    <sub>Open to collaborations, internships, and full stack engineering opportunities.</sub>
-  </p>
-  <br />
-</div>
+### 3. 🗳️ College Voting System
 
-<!-- Footer Accent -->
-<div align="center">
-  <img
-    width="100%"
-    src="https://capsule-render.vercel.app/api?type=blur&height=100&color=0:172554,50:0f172a,100:0d1117&section=footer&animation=fadeIn"
-    alt=""
-  />
-</div>
+A full-stack online voting platform designed to conduct secure and organized college elections.
+
+**Key Features:**
+
+- Multiple user roles.
+- JWT-based authentication.
+- Role-based authorization.
+- Secure one-vote-per-student restriction.
+- Election lifecycle management.
+- Voting results management.
+
+**Tech Stack:** React.js, JavaScript, Vite, Tailwind CSS, Node.js, Express.js, MySQL, JWT, bcryptjs, Brevo.
+
+🔗 [GitHub Repository](https://github.com/Sivamani52/college-voting-system)
+
+🌐 [Live Demo](https://college-voting-system-mu.vercel.app/login)
+
+---
+
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Sivamani52&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Sivamani52\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+
+\<img width="49%" src="[https://github-readme-streak-stats.demolab.com?user=Sivamani52&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.demolab.com?user=Sivamani52\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+### 💻 Most Used Languages
+
+\<div align="center">
+
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Sivamani52&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Sivamani52\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
+
+---
+
+## 🧩 LeetCode Profile
+
+\<div align="center">
+
+\<a href="[https://leetcode.com/u/Sivamani52/](https://leetcode.com/u/Sivamani52/)">   \<img src="[https://leetcard.jacoblin.cool/Sivamani52?theme=dark&font=Fira%20Code&ext=heatmap](https://leetcard.jacoblin.cool/Sivamani52?theme=dark\&font=Fira%20Code\&ext=heatmap)" alt="LeetCode Stats"/> \</a>
+
+\<br/>
+
+[Visit My LeetCode Profile](https://leetcode.com/u/Sivamani52/)
+
+\</div>
+
+---
+
+## 🏆 Certifications
+
+- 🎓 **Uptoskills** – Full Stack Developer Internship Certificate.
+- 📜 **Uptoskills** – Internship Experience Certificate.
+- ☁️ **NPTEL** – Cloud Computing Certification.
+
+---
+
+## 📚 Currently Learning
+
+- ☕ Advanced Java & Data Structures and Algorithms.
+- ⚛️ Advanced React.js Concepts.
+- 🟢 Node.js & Express.js.
+- 🍃 MongoDB.
+- 🗄️ SQL & Database Management.
+- 🚀 Full Stack Development.
+
+---
+
+## 🤝 Open to Collaborate On
+
+- Open-source projects.
+- Full Stack Web Development projects.
+- Real-world problem-solving applications.
+- Innovative startup ideas.
+
+---
+
+## 🌐 Connect With Me
+
+\<div align="center">
+
+\<a href="mailto\:nadavalasivamani53\@gmail.com">   \<img src="[https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Gmail-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+
+\<a href="[https://www.linkedin.com/in/sivamani-nadavala-817057327/](https://www.linkedin.com/in/sivamani-nadavala-817057327/)">   \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+
+\<a href="[https://github.com/Sivamani52](https://github.com/Sivamani52)">   \<img src="[https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-100000?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+
+\<a href="[https://leetcode.com/u/Sivamani52/](https://leetcode.com/u/Sivamani52/)">   \<img src="[https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)"/> \</a>
+
+\</div>
+
+---
+
+\<div align="center">
+
+### 💡 Developer Quote
+
+*"Great things are built one line of code at a time."*
+
+**Thanks for visiting my profile! Let's build something meaningful together. 🚀**
+
+\</div>
+
